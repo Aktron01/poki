@@ -1,0 +1,3 @@
+script_key = "KEY"; -- A key might be required, if not, delete this line.
+loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/54d82324acf9fa4aa85f1dd9b842b09f.lua"))()
+ 
